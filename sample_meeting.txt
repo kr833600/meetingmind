@@ -1,0 +1,10 @@
+Priya: Okay everyone, let's start the weekly project sync for the Orion app.
+Rahul: The login module is done. I tested it yesterday and it works on Android and iOS.
+Priya: Great. So we decided to launch the beta on 15 December. Is everyone fine with that?
+Anita: Yes, but I need the final designs by 5 December, otherwise the landing page will be late.
+Priya: Sam, please share the final designs with Anita by 5 December.
+Sam: Sure, I will send them by Friday the 5th.
+Rahul: I will fix the payment bug and also write the test report by 8 December.
+Priya: Also we agreed to drop the dark mode feature from the first release. It can come later.
+Anita: I will email the beta testers list to Priya by 10 December.
+Priya: Perfect. Meeting ends. Thanks all.
